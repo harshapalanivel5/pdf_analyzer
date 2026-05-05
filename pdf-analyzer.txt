@@ -1,0 +1,11 @@
+python -m venv venv
+venv\Scripts\activate
+
+pip install python-doctr[torch]
+
+pip install opencv-python pillow matplotlib
+
+[notice] A new release of pip is available: 25.3 -> 26.1
+[notice] To update, run: python.exe -m pip install --upgrade pip
+
+python -m pip install --upgrade pip

@@ -1,0 +1,26 @@
+pip install fastapi uvicorn python-multipart
+
+
+uvicorn main:app --reload
+
+
+pip install fastapi uvicorn python-multipart pypdf python-docx requests
+
+pip install fastapi uvicorn python-multipart pypdf pillow pdf2image pytesseract python-docx reportlab
+
+
+tesseract --version
+
+
+pip install PyMuPDF
+
+pip install google-cloud-vision
+
+pip install openai
+
+pip install PyPDF2
+
+pip uninstall jinja2 -y
+pip install jinja2==3.1.4
+
+pip install pypdf
